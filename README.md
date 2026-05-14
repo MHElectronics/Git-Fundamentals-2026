@@ -12,28 +12,29 @@ BSc in Computer Science and Engineering, United International University
 
 ---
 
-# Table of Contents
+## 📚 Table of Contents
 
-1. Introduction to Git
-2. Installing Git
-3. Initial Git Configuration
-4. Creating Your First Repository
-5. Cloning Repositories
-6. Git Authentication
-7. Daily Git Workflow
-8. Understanding Commits
-9. Branching and Merging
-10. Working with Remote Repositories
-11. Fork and Open Source Workflow
-12. Pull Requests (PR)
-13. Rollback and Recovery
-14. GitHub CLI (gh)
-15. CI/CD and Deployment Basics
-16. Heroku Deployment Guide
-17. Git Best Practices
-18. Troubleshooting Common Problems
-19. Quick Command Cheat Sheet
-20. Conclusion
+* [Introduction to Git](#-introduction-to-git)
+* [Installing Git](#-installing-git)
+* [Initial Git Configuration](#-initial-git-configuration)
+* [Creating Your First Repository](#-creating-your-first-repository)
+* [Cloning Repositories](#-cloning-repositories)
+* [Git Authentication](#-git-authentication)
+* [Daily Git Workflow](#-daily-git-workflow)
+* [Understanding Commits](#-understanding-commits)
+* [Branching and Merging](#-branching-and-merging)
+* [Working with Remote Repositories](#-working-with-remote-repositories)
+* [Fork and Open Source Workflow](#-fork-and-open-source-workflow)
+* [Pull Requests (PR)](#-pull-requests-pr)
+* [Rollback and Recovery](#-rollback-and-recovery)
+* [GitHub CLI (gh)](#-github-cli-gh)
+* [CI/CD and Deployment Basics](#-cicd-and-deployment-basics)
+* [Heroku Deployment Guide](#-heroku-deployment-guide)
+* [Git Best Practices](#-git-best-practices)
+* [Troubleshooting Common Problems](#-troubleshooting-common-problems)
+* [Quick Command Cheat Sheet](#-quick-command-cheat-sheet)
+* [Conclusion](#-conclusion)
+
 
 ---
 
