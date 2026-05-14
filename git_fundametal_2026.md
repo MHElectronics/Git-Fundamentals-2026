@@ -1173,4 +1173,4 @@ git remote -v
 
 ---
 
-Source Reference: Original uploaded Git guide document. fileciteturn0file0L1-L20
+Source Reference: Original uploaded Git guide document.
